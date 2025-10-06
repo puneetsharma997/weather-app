@@ -1,0 +1,61 @@
+.weather-content-container {
+  .city {
+    h2 {
+      font-family: 'Poppins';
+      font-size: 2.1rem;
+      font-weight: bold;
+      color: #00235b;
+    }
+  }
+
+  .date {
+    span {
+      font-family: 'Poppins';
+      font-size: 1.2rem;
+      font-weight: 500;
+      font-style: italic;
+      color: #00235b;
+    }
+  }
+
+  .temp {
+    font-family: 'Poppins';
+    font-size: 5rem;
+    font-weight: 700;
+    color: #00235b;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 0.5rem;
+
+    .temp-degree {
+      font-size: 2.1rem;
+    }
+  }
+
+  .weather-desc {
+    color: #ff595e;
+    font-family: 'Poppins';
+    font-size: 1.4rem;
+    font-weight: 500;
+    margin-top: 0px !important;
+  }
+
+  .weather-info {
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    font-family: 'Poppins';
+    font-size: 1.3rem;
+    font-weight: 600;
+    color: #00235b;
+    .col {
+      display: flex;
+      align-items: center;
+      text-align: start;
+      line-height: 1px;
+      gap: 1rem;
+    }
+  }
+}
